@@ -16,11 +16,15 @@ As is often the case, this has been an extremely busy year for Team Broll-E but 
 
 So far, we have managed to gather our requirements, define features, make key technology decisions and even develop the following so far: 
 
-* Develop wireframes.
+* Develop wireframes for the UI.
 * Qr Code Reader.
 * NoSQL database integration with Python OS running on Kiosk. 
 * Kiosk Hardware. 
 
 We have covered a lot of ground over the last few weeks but we are not finished yet.
-In the next couple of weeks, we will have managed to integrate so many of our 
+In the next couple of weeks, we will be at a stage where we can finally integrate our app with our new hardware and then the fun begins. 
+
+This will mark our potentially minimal viable product and testing can officially begin. 
+
+Watch this space!
 
