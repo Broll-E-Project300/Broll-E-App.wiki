@@ -10,3 +10,17 @@ We are required to produce a group project solving a specific problem using tech
 
 For this purpose, we proposed Broll-E, a rain gear rental system specialising in Umbrella hire. 
 
+The system will be a mix of hardware and software, comprising both an app as used by the customer, and a kiosk, where umbrellas will be stored, retrieved and returned. 
+
+As is often the case, this has been an extremely busy year for Team Broll-E but we are breaking ground with this project. 
+
+So far, we have managed to gather our requirements, define features, make key technology decisions and even develop the following so far: 
+
+* Develop wireframes.
+* Qr Code Reader.
+* NoSQL database integration with Python OS running on Kiosk. 
+* Kiosk Hardware. 
+
+We have covered a lot of ground over the last few weeks but we are not finished yet.
+In the next couple of weeks, we will have managed to integrate so many of our 
+
