@@ -17,7 +17,7 @@ As is often the case, this has been an extremely busy year for Team Broll-E but 
 So far, we have managed to gather our requirements, define features, make key technology decisions and even develop the following so far: 
 
 * Develop wireframes for the UI.
-* Qr Code Reader.
+* QR Code Reader.
 * NoSQL database integration with Python OS running on Kiosk. 
 * Kiosk Hardware. 
 
