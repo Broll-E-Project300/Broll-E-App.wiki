@@ -8,7 +8,7 @@ After investigating our App development platform, we found that both Android and
 
 Similarly, we were still weighing up the pros and cons of our cloud environment options. We knew that both AWS and Azure were avauilable options, but again, it was hard to decipher which would give us the biggest edge during development time. We decided to set about drilling down even deeper and trying to test what was in each. One key feature we required was an authentication solution to be used across both our app and our kiosks and it would be this which we would investigate as our top priority. 
 
-<img src="https://cdn.pixabay.com/photo/2013/07/26/07/13/arrows-167536_960_720.jpg"/>
+<img src="https://cdn.pixabay.com/photo/2013/11/15/13/57/road-210913_960_720.jpg"/>
 
 We are navigating through the dark but the way forward is becoming ever clearer with each new test we conduct. 
 
