@@ -13,7 +13,7 @@ This culminated in several meetings and draft documents being drawn up. Eventual
 
 In addition, we knew we needed an app, but were still undecided on what tools to use for this, initially considering Xamarin, for it's cross compatibility across Android and iOS, we decided we would research both this and Android studio to investigate which would give us the best result.
 
-<img src="https://cdn.pixabay.com/photo/2019/06/14/09/25/cloud-4273197_960_720.png" width="200" height="200" style="float:left;" />
+<img src="https://cdn.pixabay.com/photo/2019/06/14/09/25/cloud-4273197_960_720.png" width="200" height="200"/>
 
 We also needed a cloud environment with a viable, robust database but again, were unsure as to which option served us best. We opted to investigate both Azure and AWS and that we would decide upon which gave us the biggest return on investment, with a minimal learning/development curve. 
 
