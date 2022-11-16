@@ -15,3 +15,13 @@ We opted to develop the same, simple QR code reader in both Android studio and X
 
 After much discussion and cosideration, we decided Android studio, with it's more lightweight and Android-native functionality, was the best option for our needs. After all, this was a tool we are currently using weekly in college, and all these factors led to this decision.
 
+## It's in the cloud
+One more key area we were still struggling to make a final decision on, was what cloud technology and database to use. We had liked the idea of AWS and Azure plus, we knew we had access to both as students of the university. However, give the shere similarity in the products plus the vast randge of services offered under both, making a decision was tough. While we had worked with AWS, none of us felt the level of development involved with it was within the scope of this project. We all had first hand experience as to how AWS, as powerful as it is, can be a notorious time sink should anything go awry. 
+
+Azure on the other hand, seemed like an excellent option. It appeared much more user friendly, the UI was consitent, plus it provided everything we needed out of the box, or so we thought. 
+
+As previously mentioned, one key feature we required, was that of scalable authentication of users. For this, we had read and researched Active Directoryunder Azure. However, when investigating this, it was discovered this particular feature was heavily restricted under our global accounts with the University, it instead, having a master federated user, leaving the conifguration of Active Directory unavailable to us, the uninitiated. 
+We were at a loss once more. 
+ 
+<img src="https://cdn.pixabay.com/photo/2015/05/25/05/27/network-782707_960_720.png" width="200"/>
+
