@@ -1,5 +1,7 @@
 # The Calm before the storm
 
+![](https://cdn.pixabay.com/photo/2016/12/02/02/10/idea-1876659_960_720.jpg)
+
 As with any project, the first steps are always difficult.
 For team BROLL-E, this was no exception. 
 
