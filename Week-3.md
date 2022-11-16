@@ -25,3 +25,9 @@ We were at a loss once more.
  
 <img src="https://cdn.pixabay.com/photo/2015/05/25/05/27/network-782707_960_720.png" width="200"/>
 
+Something drastic was needed. We knew what we needed to create our product, but we needed an infrastructure so intutive and functional out of the box, that we could focus on the product first, rather than concern ourselves with external infrastructure. 
+
+The answer? Firebase. We discussed the options available and everyone agreed that, for our purposes, Google's firebase was an off the shelf solution giving us everything we needed. Furthermore, as it's a google product, just like Android itsel, it integrates almost seamlessly with Android studio. A win-win all round. 
+
+Development is a Go-Go. 
+
