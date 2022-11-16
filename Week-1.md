@@ -11,7 +11,10 @@ Our first port of call was to work out what the exact usecase of our product was
 
 This culminated in several meetings and draft documents being drawn up. Eventually, we formulated a flow that would simlify the product for the user and still achieve our business goals. The next step, was to break these user stories into features and place them on Trello. 
 
-In addition, we knew we needed an app, but were still undecided on what tools to use for this, initially considering Xamarin, for it's cross compatibility across Android and iOS, we decided we would research this to investigate whether this would be a help or am hindrance to our development process. 
+In addition, we knew we needed an app, but were still undecided on what tools to use for this, initially considering Xamarin, for it's cross compatibility across Android and iOS, we decided we would research both this and Android studio to investigate which would give us the best result.
 
-We also needed a cloud environment with a viable, robust database but again, were unsure as to which option served us best.
+![](https://cdn.pixabay.com/photo/2019/06/14/09/25/cloud-4273197_960_720.png =100x20) 
 
+We also needed a cloud environment with a viable, robust database but again, were unsure as to which option served us best. We opted to investigate both Azure and AWS and that we would decide upon which gave us the biggest return on investment, with a minimal learning/development curve. 
+
+Things are early days still but we are on track to start creating something special. 
